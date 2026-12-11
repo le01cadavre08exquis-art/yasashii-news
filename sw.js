@@ -1,0 +1,46 @@
+/* やさしいニュース サービスワーカー
+   - 見た目のファイル（HTML/CSS/JS/アイコン）: ネット優先。つながらないときだけキャッシュ。
+   - 号のデータ（editions/*.json）: 必ずネットから取る（最新号が出るように）。つながらないときだけキャッシュ。
+   画面のデザインを変えたときは、下の CACHE の数字を上げてください。 */
+var CACHE = "yasashii-news-v1";
+var SHELL = ["./", "./index.html", "./list.html", "./issue.html", "./style.css", "./app.js",
+  "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
+
+self.addEventListener("install", function (event) {
+  event.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
+});
+
+self.addEventListener("activate", function (event) {
+  event.waitUntil(caches.keys().then(function (keys) {
+    return Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
+  }).then(function () { return self.clients.claim(); }));
+});
+
+self.addEventListener("fetch", function (event) {
+  var req = event.request;
+  if (req.method !== "GET") return;
+  var url = new URL(req.url);
+  if (url.origin !== location.origin) return;
+
+  var isData = url.pathname.indexOf("/editions/") !== -1;
+  var netReq = isData ? new Request(req, { cache: "no-store" }) : req;
+
+  event.respondWith(
+    fetch(netReq).then(function (res) {
+      if (res && res.ok) {
+        var copy = res.clone();
+        // キャッシュには時刻付きの ?v= を外したキーで保存
+        var key = isData ? url.origin + url.pathname : req;
+        caches.open(CACHE).then(function (c) { c.put(key, copy); });
+      }
+      return res;
+    }).catch(function () {
+      var key = isData ? url.origin + url.pathname : req;
+      return caches.match(key, { ignoreSearch: true }).then(function (hit) {
+        if (hit) return hit;
+        if (req.mode === "navigate") return caches.match("./index.html");
+        return new Response("", { status: 503, statusText: "オフライン" });
+      });
+    })
+  );
+});

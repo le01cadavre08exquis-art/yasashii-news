@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-11-am",
+  "date": "2026-12-11",
+  "weekday": "金曜日",
+  "edition": "朝刊",
+  "weather": "きょうの尼崎・神戸あたりの天気は、くもり時々晴れです。昼は18度くらいで、12月にしてはあたたかい一日です。",
+  "articles": [
+    {
+      "title": "尼崎の公園に、あたたかな光の飾り",
+      "body": "阪神尼崎駅の前の中央公園で、冬の光の飾りが始まりました。\n笑顔を描いた約2,500個の「ひかりの実」が光っています。\n来年1月11日まで楽しめます。",
+      "sources": [
+        "https://www.city.amagasaki.hyogo.jp/kurashi/siminsanka/matidukuri/1034936/1038123/1044535.html"
+      ]
+    },
+    {
+      "title": "丹波篠山で、黒豆の出荷がさかんに",
+      "body": "丹波篠山市で、特産の黒豆の出荷が続いています。\n粒が大きく、お正月のおせちによく使われます。\n農家の皆さんが手で選んで、全国へ送っています。",
+      "sources": [
+        "https://news.web.nhk/newsweb/na/nd-20261210de89877",
+        "https://www.asahi.com/articles/ASVDB3VCDVDBPIHB007M.html"
+      ]
+    },
+    {
+      "title": "神戸に、トナカイの「リノ」がやってきました",
+      "body": "神戸どうぶつ王国に、冬のあいだだけトナカイが来ています。\n名前は「リノ」、5才の女の子です。\n赤いマントと鈴をつけて、お客様と写真を撮っています。",
+      "sources": [
+        "https://yasashii.asahi.com/articles/article_0019643.html"
+      ]
+    },
+    {
+      "title": "フィギュアスケートで、日本の選手が1位から3位まで",
+      "body": "中国での大きな大会で、女子の最初の演技がありました。\n島田麻央さん、中井亜美さん、千葉百音さんが1位から3位です。",
+      "sources": [
+        "https://www.nikkansports.com/sports/figure/news/202612100001993.html"
+      ]
+    },
+    {
+      "title": "日本の科学者に、ノーベル賞のメダル",
+      "body": "スウェーデンで授賞式があり、そあい憲三さんが化学賞のメダルを受け取りました。\n国王から直接渡され、「とても感激しています」と笑顔で話しました。",
+      "sources": [
+        "https://news.web.nhk/newsweb/na/nd-20261211de90023"
+      ]
+    }
+  ],
+  "talk": "むかし、お正月に黒豆を煮たことはありますか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28202/10days.html"
+  ]
+}
