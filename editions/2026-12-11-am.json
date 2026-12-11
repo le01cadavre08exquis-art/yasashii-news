@@ -3,18 +3,27 @@
   "date": "2026-12-11",
   "weekday": "金曜日",
   "edition": "朝刊",
-  "weather": "きょうの尼崎・神戸あたりの天気は、くもり時々晴れです。昼は18度くらいで、12月にしてはあたたかい一日です。",
+  "weather": "きょうの佐用町の天気は、くもり時々晴れです。昼は17度くらいまで上がり、12月にしてはあたたかい一日です。",
   "articles": [
     {
-      "title": "尼崎の公園に、あたたかな光の飾り",
-      "body": "阪神尼崎駅の前の中央公園で、冬の光の飾りが始まりました。\n笑顔を描いた約2,500個の「ひかりの実」が光っています。\n来年1月11日まで楽しめます。",
+      "title": "三日月駅前に、冬のイルミネーション",
+      "body": "佐用町の三日月駅前で、冬のイルミネーションがかがやいています。\n12月6日には、地域の子どもたちと点灯式がありました。\n来年1月30日まで、夕方5時から楽しむことができます。",
       "sources": [
-        "https://www.city.amagasaki.hyogo.jp/kurashi/siminsanka/matidukuri/1034936/1038123/1044535.html"
+        "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=12971",
+        "https://www.town.sayo.lg.jp/cms-sypher/open_imgs/info/0000029768.pdf"
       ],
       "image": "editions/images/2026-12-11-am-1.jpg",
       "image_alt": "光のトンネルのように、金色のイルミネーションが続く道（イメージ写真）",
       "image_credit": "写真: cyber0515 / Wikimedia Commons (CC BY-SA 3.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Winter_Illumination_at_Nabana-no-Sato.jpg"
+    },
+    {
+      "title": "久崎で、手づくりの「年の市」が開かれます",
+      "body": "12月20日の日曜日、久崎の商店街で「ザ！久崎市」が開かれます。\n地域の皆さんのお店や、キッチンカーがならびます。\nステージでは、もちまきや、お楽しみのくじ引きもあります。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/event/detail.jsp?id=12995",
+        "https://x.com/SayoTown/status/2130708437403046070"
+      ]
     },
     {
       "title": "丹波篠山で、黒豆の出荷がさかんに",
@@ -40,17 +49,6 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Reindeer_Ljungris_October_2014_02.jpg"
     },
     {
-      "title": "フィギュアスケートで、日本の選手が1位から3位まで",
-      "body": "中国での大きな大会で、女子の最初の演技がありました。\n島田麻央さん、中井亜美さん、千葉百音さんが1位から3位です。",
-      "sources": [
-        "https://www.nikkansports.com/sports/figure/news/202612100001993.html"
-      ],
-      "image": "editions/images/2026-12-11-am-4.jpg",
-      "image_alt": "氷の上で演技する、女子フィギュアスケートの選手",
-      "image_credit": "写真: Sandro Halank, Wikimedia Commons (CC BY-SA 4.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:2020-01-11_Women%27s_Single_Figure_Skating_Short_Program_(2020_Winter_Youth_Olympics)_by_Sandro_Halank%E2%80%93029.jpg"
-    },
-    {
       "title": "日本の科学者に、ノーベル賞のメダル",
       "body": "スウェーデンで授賞式があり、そあい憲三さんが化学賞のメダルを受け取りました。\n国王から直接渡され、「とても感激しています」と笑顔で話しました。",
       "sources": [
@@ -64,6 +62,7 @@
   ],
   "talk": "むかし、お正月に黒豆を煮たことはありますか？",
   "weather_sources": [
-    "https://tenki.jp/forecast/6/31/6310/28202/10days.html"
-  ]
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ],
+  "weather_icon": "partly-cloudy"
 }
