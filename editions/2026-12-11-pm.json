@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-11-pm",
+  "date": "2026-12-11",
+  "weekday": "金曜日",
+  "edition": "夕刊",
+  "weather": "きょうの佐用町は、くもり時々晴れでした。\n昼は16度まで上がり、あたたかでした。\n今夜は冷えこみ、あすは晴れ時々くもりの見込みです。",
+  "weather_icon": "partly-cloudy",
+  "articles": [
+    {
+      "title": "あさって、佐用でリレーマラソン",
+      "body": "12月13日の日曜日、佐用町でリレーマラソンが開かれます。\n佐用川のまわりを、たすきをつないで走ります。\n走ったあとは、名物ホルモン焼きうどんの当たる抽選会もあります。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/event/detail.jsp?id=8779"
+      ],
+      "image": "editions/images/2026-12-11-pm-1.jpg",
+      "image_alt": "たすきをかけて、坂道を走るランナー（イメージ写真）",
+      "image_credit": "写真: Cassiopeia sweet / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tozan_Kowakidani_cross_Ekiden_Meidai.jpg"
+    },
+    {
+      "title": "西はりま天文台で、ろうそくと星の夜",
+      "body": "12月19日の土曜日、西はりま天文台で「キャンドルナイト」があります。\n夕方6時から、ろうそくの灯りが天文台をつつみます。\n夜には、冬の星空をながめる会もあります。",
+      "sources": [
+        "https://www.nhao.jp/public/news/261219CN.html",
+        "https://kobebrighten.com/ja/events/nishiharima-observatory-candle-night/"
+      ],
+      "image": "editions/images/2026-12-11-pm-2.jpg",
+      "image_alt": "冬の西はりま天文台の建物",
+      "image_credit": "写真: ぷんすけ / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:NHAO_buildings_in_winter.jpg"
+    },
+    {
+      "title": "たつの市で、カキの水あげが本番に",
+      "body": "たつの市の海で、冬の味覚のカキがとれる季節です。\n身が大きく、火を通しても縮みにくいのが自慢です。\n今年は順調に育ち、来年の春まで続くそうです。",
+      "sources": [
+        "https://news.ntv.co.jp/n/ytv/category/society/yt77a21eca574c48a28a72325d73272e63"
+      ],
+      "image": "editions/images/2026-12-11-pm-3.jpg",
+      "image_alt": "皿に並んだ、殻つきのカキ（イメージ写真）",
+      "image_credit": "写真: David Monniaux / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_p1040848.jpg"
+    },
+    {
+      "title": "姫路城が、きょうは無料に",
+      "body": "きょう12月11日は、姫路城が世界遺産になった日です。\nこれを祝って、姫路城や好古園などが無料で開かれました。\n33年前、法隆寺とともに日本で初めて選ばれました。",
+      "sources": [
+        "https://kobe-journal.com/archives/6387336423.html"
+      ],
+      "image": "editions/images/2026-12-11-pm-4.jpg",
+      "image_alt": "白くかがやく姫路城の天守",
+      "image_credit": "写真: Gorgo / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_0804_1.jpg"
+    },
+    {
+      "title": "14日は、赤穂の義士祭",
+      "body": "12月14日の月曜日、赤穂市で「赤穂義士祭」が開かれます。\n忠臣蔵の義士たちの行列が、城下町をねり歩きます。\n大石内蔵助の役は、俳優の松平健さんです。",
+      "sources": [
+        "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html"
+      ],
+      "image": "editions/images/2026-12-11-pm-5.jpg",
+      "image_alt": "赤穂義士祭で、町を歩く義士の行列",
+      "image_credit": "写真: Corpse Reviver / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ako_Gishisai_De09_12.jpg"
+    }
+  ],
+  "talk": "むかし、姫路城や赤穂のお城へ、出かけたことはありますか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
