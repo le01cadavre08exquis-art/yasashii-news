@@ -48,6 +48,30 @@
     return (+m[1]) + "年" + (+m[2]) + "月" + (+m[3]) + "日（" + weekdayOf(ed) + "）";
   }
 
+  // 写真はリポジトリ内の相対パスだけ許可（外部サイトの画像・直リンクは表示しない）
+  function safeImagePath(src) {
+    if (typeof src !== "string") return null;
+    src = src.trim().replace(/^\.\//, "");
+    if (!/^editions\/images\/[A-Za-z0-9._\-\/]+\.(jpe?g|png|webp|gif)$/i.test(src)) return null;
+    if (src.indexOf("..") !== -1) return null;
+    return "./" + src;
+  }
+
+  function photoFigure(a) {
+    var src = safeImagePath(a.image);
+    if (!src) return null;
+    var fig = el("figure", "photo");
+    var img = document.createElement("img");
+    img.src = src;
+    img.alt = a.image_alt || "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.addEventListener("error", function () { fig.remove(); });
+    fig.appendChild(img);
+    if (a.image_credit) fig.appendChild(el("figcaption", "credit", a.image_credit));
+    return fig;
+  }
+
   function renderEdition(ed, isLatest) {
     var main = $("content");
     main.textContent = "";
@@ -66,8 +90,18 @@
     // 天気
     if (ed.weather) {
       var w = el("section", "weather");
-      w.appendChild(el("p", "label", "てんき"));
-      w.appendChild(el("p", "body", ed.weather));
+      var kind = window.YasashiiWeather ? window.YasashiiWeather.resolve(ed) : null;
+      if (kind) {
+        var ic = el("div", "weather-icon");
+        ic.innerHTML = window.YasashiiWeather.svg(kind);
+        ic.setAttribute("data-kind", kind);
+        w.appendChild(ic);
+        w.classList.add("has-icon");
+      }
+      var wt = el("div", "weather-text");
+      wt.appendChild(el("p", "label", "てんき"));
+      wt.appendChild(el("p", "body", ed.weather));
+      w.appendChild(wt);
       main.appendChild(w);
     }
 
@@ -76,6 +110,8 @@
       var sec = el("section", "article");
       sec.appendChild(el("p", "num", "ニュース　" + (i + 1)));
       sec.appendChild(el("h2", null, a.title || ""));
+      var fig = photoFigure(a);
+      if (fig) sec.appendChild(fig);
       var p = el("p", "body");
       String(a.body || "").split(/\n+/).forEach(function (line) {
         line = line.trim();
@@ -127,7 +163,10 @@
       });
     }
     addSrc("天気", ed.weather_sources);
-    (ed.articles || []).forEach(function (a, i) { addSrc((i + 1) + ". " + (a.title || ""), a.sources); });
+    (ed.articles || []).forEach(function (a, i) {
+      addSrc((i + 1) + ". " + (a.title || ""), a.sources);
+      if (safeImagePath(a.image) && a.image_source_url) addSrc((i + 1) + ". 写真", [a.image_source_url]);
+    });
     if (!ul.children.length) ul.appendChild(el("li", null, "出典の記録はありません。"));
     det.appendChild(ul);
     main.appendChild(det);

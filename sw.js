@@ -1,10 +1,12 @@
 /* やさしいニュース サービスワーカー
    - 見た目のファイル（HTML/CSS/JS/アイコン）: ネット優先。つながらないときだけキャッシュ。
    - 号のデータ（editions/*.json）: 必ずネットから取る（最新号が出るように）。つながらないときだけキャッシュ。
+   - 記事の写真（editions/images/*）: ネット優先。取れたらキャッシュし、オフラインではキャッシュを使う。
+   - 天気イラストは weather-icons.js の中のSVGなので、JS と一緒にキャッシュされる。
    画面のデザインを変えたときは、下の CACHE の数字を上げてください。 */
-var CACHE = "yasashii-news-v2";
+var CACHE = "yasashii-news-v3";
 var SHELL = ["./", "./index.html", "./list.html", "./issue.html", "./style.css", "./app.js",
-  "./fonts.css", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
+  "./fonts.css", "./weather-icons.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", function (event) {
   event.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
@@ -24,8 +26,24 @@ self.addEventListener("fetch", function (event) {
 
   var isData = url.pathname.indexOf("/editions/") !== -1;
   var isFont = url.pathname.indexOf("/fonts/") !== -1 && url.pathname.indexOf(".woff2") !== -1;
+  var isImage = url.pathname.indexOf("/editions/images/") !== -1;
 
   // フォントファイル: 名前が変わらないのでキャッシュ優先（オフラインでも Noto Sans JP で表示）
+  // 記事の写真: まずネットから取り、つながらないときはキャッシュ（オフラインでも写真が出るように）
+  if (isImage) {
+    event.respondWith(
+      fetch(req).then(function (res) {
+        if (res && res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
+        return res;
+      }).catch(function () {
+        return caches.match(req, { ignoreSearch: true }).then(function (hit) {
+          return hit || new Response("", { status: 503, statusText: "オフライン" });
+        });
+      })
+    );
+    return;
+  }
+
   if (isFont) {
     event.respondWith(caches.match(req).then(function (hit) {
       return hit || fetch(req).then(function (res) {

@@ -1,12 +1,14 @@
-/* やさしいニュース — 共通スタイル v2
-   老眼の方にも読みやすいよう、大きめ・太め・くっきり。フォントは Noto Sans JP（fonts.css で自己ホスト）。 */
+/* やさしいニュース — 共通スタイル v3
+   老眼の方にも読みやすいよう、大きめ・太め・くっきり。フォントは Noto Sans JP（fonts.css で自己ホスト）。
+   配色は新聞紙面に近づける: 新聞紙のようなオフホワイト地、インクの黒、二重罫線、紺と臙脂の控えめなアクセント。 */
 :root {
-  --paper: #fbf8f1;
-  --ink: #0d0c0a;         /* ほぼ黒 */
-  --rule: #1c1a17;
-  --line: #8c8474;
-  --accent: #6b211d;      /* 濃い臙脂 */
-  --band: #f1ead9;
+  --paper: #f3f2ee;       /* 新聞紙に近いオフホワイト */
+  --ink: #111111;         /* 新聞インクの黒 */
+  --rule: #111111;
+  --line: #333333;        /* 濃いチャコール */
+  --accent: #7a2420;      /* 控えめな臙脂 */
+  --navy: #1c3058;        /* 控えめな新聞風の紺 */
+  --band: #e9e8e3;        /* 地より少し濃いグレー */
   --gothic: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "YuGothic", "Noto Sans CJK JP", "Meiryo", sans-serif;
 }
 * { box-sizing: border-box; }
@@ -30,8 +32,10 @@ body {
 /* 題字 */
 .masthead {
   text-align: center;
-  padding: 44px 0 24px;
-  border-bottom: 7px double var(--rule);
+  padding: 36px 0 24px;
+  border-top: 12px solid var(--ink);
+  border-bottom: 8px double var(--rule);
+  margin-top: 18px;
 }
 .masthead .kicker {
   font-size: 30px;
@@ -62,9 +66,10 @@ body {
 .dateline .edition {
   display: inline-block;
   white-space: nowrap;
-  border: 4px solid var(--accent);
-  color: var(--accent);
-  border-radius: 10px;
+  background: var(--navy);
+  border: 3px solid var(--navy);
+  color: #ffffff;
+  border-radius: 6px;
   padding: 0 18px;
   font-size: 42px;
   font-weight: 700;
@@ -75,14 +80,22 @@ body {
 .weather {
   margin: 44px 0 0;
   background: var(--band);
-  border-left: 12px solid var(--accent);
-  padding: 28px 32px;
+  border-top: 4px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  border-left: 10px solid var(--navy);
+  padding: 26px 30px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
 }
+.weather-icon { flex: 0 0 auto; width: 190px; height: 190px; }
+.weather-icon svg { display: block; width: 100%; height: 100%; }
+.weather-text { flex: 1 1 auto; min-width: 0; }
 .weather .label {
   font-size: 36px;
   font-weight: 700;
   letter-spacing: .2em;
-  color: var(--accent);
+  color: var(--navy);
   margin: 0 0 8px;
 }
 .weather p.body { margin: 0; font-size: 42px; font-weight: 500; line-height: 1.9; word-break: auto-phrase; }
@@ -91,6 +104,7 @@ body {
 .article {
   padding: 80px 0 72px;
   border-bottom: 5px solid var(--rule);
+  box-shadow: 0 9px 0 -7px var(--rule);
   min-height: 78vh;
   display: flex;
   flex-direction: column;
@@ -109,9 +123,26 @@ body {
   line-height: 1.45;
   margin: 0 0 34px;
   padding-bottom: 20px;
-  border-bottom: 3px solid var(--line);
+  border-bottom: 2px solid var(--line);
   text-wrap: balance;
   word-break: auto-phrase;
+}
+/* 記事の写真 */
+.photo { margin: 0 0 36px; }
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--ink);
+  background: var(--band);
+}
+.photo .credit {
+  margin-top: 10px;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #333333;
+  text-align: right;
 }
 .article p.body { margin: 0; font-size: 44px; font-weight: 500; line-height: 2.0; word-break: auto-phrase; }
 .article p.body span.line { display: block; }
@@ -122,7 +153,7 @@ body {
   border: 5px solid var(--rule);
   padding: 44px 36px;
   text-align: center;
-  background: #fffdf8;
+  background: #faf9f6;
 }
 .talk h2 {
   font-size: 38px;
@@ -176,7 +207,7 @@ details.family a { color: #0a3470; text-decoration: underline; overflow-wrap: an
   margin: 56px 0 30px;
   letter-spacing: .12em;
 }
-.issues { list-style: none; margin: 0; padding: 0; border-top: 5px solid var(--rule); }
+.issues { list-style: none; margin: 0; padding: 0; border-top: 8px double var(--rule); }
 .issues li { border-bottom: 3px solid var(--line); }
 .issues a {
   display: flex;
@@ -190,9 +221,9 @@ details.family a { color: #0a3470; text-decoration: underline; overflow-wrap: an
   font-weight: 700;
 }
 .issues a .edition {
-  border: 4px solid var(--accent);
-  color: var(--accent);
-  border-radius: 10px;
+  border: 3px solid var(--navy);
+  color: var(--navy);
+  border-radius: 6px;
   padding: 0 16px;
   font-size: 36px;
   font-weight: 700;
@@ -207,9 +238,9 @@ details.family a { color: #0a3470; text-decoration: underline; overflow-wrap: an
   white-space: nowrap;
   font-size: 28px;
   font-weight: 700;
-  background: var(--accent);
+  background: var(--navy);
   color: #fff;
-  border-radius: 999px;
+  border-radius: 6px;
   padding: 2px 18px;
   margin-left: 18px;
 }
@@ -223,6 +254,7 @@ details.family a { color: #0a3470; text-decoration: underline; overflow-wrap: an
   .dateline { font-size: 42px; }
   .dateline .edition { font-size: 38px; }
   .weather p.body { font-size: 40px; }
+  .weather-icon { width: 170px; height: 170px; }
   .article h2 { font-size: 56px; }
   .article p.body { font-size: 42px; }
   .talk p { font-size: 46px; }
@@ -238,7 +270,10 @@ details.family a { color: #0a3470; text-decoration: underline; overflow-wrap: an
   .masthead h1 { font-size: 42px; letter-spacing: .02em; }
   .dateline { font-size: 28px; gap: 12px; }
   .dateline .edition { font-size: 28px; padding: 0 12px; }
-  .weather { padding: 20px 18px; border-left-width: 9px; }
+  .weather { padding: 20px 18px; border-left-width: 8px; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .weather-icon { width: 140px; height: 140px; align-self: center; }
+  .photo .credit { font-size: 18px; }
+  .masthead { border-top-width: 8px; margin-top: 10px; }
   .weather .label { font-size: 28px; }
   .weather p.body { font-size: 30px; }
   .article { padding: 56px 0 50px; }
