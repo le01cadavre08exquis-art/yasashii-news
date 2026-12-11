@@ -15,7 +15,9 @@
 | `issue.html?id=YYYY-MM-DD-am` | 指定した号を表示（`am`=朝刊、`pm`=夕刊） |
 | `list.html` | むかしの号の一覧（新しい順） |
 | `app.js` | 号データの読み込みと表示 |
-| `style.css` | 見た目（大きめ文字・紙面風） |
+| `style.css` | 見た目（大きめ・太め・高コントラストの文字） |
+| `fonts.css`, `fonts/*.woff2` | Noto Sans JP（太さ500と700）の自己ホスト。Google Fonts 配布の分割 woff2 一式 |
+| `fonts/OFL.txt` | Noto Sans JP のライセンス（SIL Open Font License 1.1） |
 | `sw.js` | ホーム画面追加用。ネット優先で取得し、オフライン時だけキャッシュを使う |
 | `manifest.webmanifest`, `icon-*.png`, `apple-touch-icon.png` | ホーム画面追加用 |
 | `editions/YYYY-MM-DD-am.json` / `-pm.json` | 1号ぶんのデータ |

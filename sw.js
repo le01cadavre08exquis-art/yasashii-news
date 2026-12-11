@@ -2,9 +2,9 @@
    - 見た目のファイル（HTML/CSS/JS/アイコン）: ネット優先。つながらないときだけキャッシュ。
    - 号のデータ（editions/*.json）: 必ずネットから取る（最新号が出るように）。つながらないときだけキャッシュ。
    画面のデザインを変えたときは、下の CACHE の数字を上げてください。 */
-var CACHE = "yasashii-news-v1";
+var CACHE = "yasashii-news-v2";
 var SHELL = ["./", "./index.html", "./list.html", "./issue.html", "./style.css", "./app.js",
-  "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
+  "./fonts.css", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", function (event) {
   event.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
@@ -23,6 +23,18 @@ self.addEventListener("fetch", function (event) {
   if (url.origin !== location.origin) return;
 
   var isData = url.pathname.indexOf("/editions/") !== -1;
+  var isFont = url.pathname.indexOf("/fonts/") !== -1 && url.pathname.indexOf(".woff2") !== -1;
+
+  // フォントファイル: 名前が変わらないのでキャッシュ優先（オフラインでも Noto Sans JP で表示）
+  if (isFont) {
+    event.respondWith(caches.match(req).then(function (hit) {
+      return hit || fetch(req).then(function (res) {
+        if (res && res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
+        return res;
+      });
+    }));
+    return;
+  }
   var netReq = isData ? new Request(req, { cache: "no-store" }) : req;
 
   event.respondWith(
