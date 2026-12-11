@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-12-am",
+  "date": "2026-12-12",
+  "weekday": "土曜日",
+  "edition": "朝刊",
+  "weather": "きょうの佐用町は、一日よく晴れる見込みです。\n昼は15度まで上がりますが、朝は冷えています。\nあすの日曜日は、くもりのち雨になりそうです。",
+  "weather_icon": "sunny",
+  "articles": [
+    {
+      "title": "佐用のホップで、ビールができました",
+      "body": "佐用町の江川地区などで、ホップが育てられています。\nホップは、ビールの苦みや香りのもとになる植物です。\nこのホップで造ったビールが、今年も売り出されました。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/seiban/202612/0021110467.shtml"
+      ],
+      "image": "editions/images/2026-12-12-am-1.jpg",
+      "image_alt": "支柱にからまって育つ、緑のホップ（イメージ写真）",
+      "image_credit": "写真: Steffen Bauer (www.saatpilot.de) / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Humulus_lupulus_(hop),_hop_vine_covering_a_support,_with_hanging_green_cones_among_the_foliage_(SaatPilot).jpg"
+    },
+    {
+      "title": "上月駅に、クリスマスの灯り",
+      "body": "12月19日の土曜日、上月駅のまわりで「クリスマスの灯り展」があります。\n地元の皆田和紙で作った、あんどんが並びます。\n夕方3時から7時ごろまでで、温かい食べ物の店も出ます。",
+      "sources": [
+        "https://sayo-community.org/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%91%8a%e7%9f%a5%ef%bc%81%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%81%ae%e7%81%af%e3%82%8a%e5%b1%95%ef%bc%9a2026%e5%b9%b412%e6%9c%8819%e6%97%a5%ef%bd%9c/"
+      ],
+      "image": "editions/images/2026-12-12-am-2.jpg",
+      "image_alt": "JR姫新線の上月駅",
+      "image_credit": "写真: Corpse Reviver / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kouzuki_Station_20.jpg"
+    },
+    {
+      "title": "南光で、プロ野球選手の野球教室",
+      "body": "12月20日の日曜日、南光スポーツ公園で野球教室があります。\nプロ野球の小深田大翔選手が、町の小中学生に教えます。\n同じ会場には、ホルモン焼きうどんなどの店も並びます。",
+      "sources": [
+        "https://eeyansayo.com/xmas-marche2026/"
+      ]
+    },
+    {
+      "title": "神鍋高原で、冬山開き",
+      "body": "豊岡市の神鍋高原で、冬山開きの神事がありました。\nスキー場の安全と、雪がたくさん降るよう祈りました。\n神鍋高原には、スキー場が3つあります。",
+      "sources": [
+        "https://news.web.nhk/newsweb/na/nd-20261207de87726"
+      ],
+      "image": "editions/images/2026-12-12-am-4.jpg",
+      "image_alt": "神鍋高原のスキー場の山なみ（雪のない季節の写真）",
+      "image_credit": "写真: 663highland / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:230503_Manba_Ski_Resort_view_from_Michinoeki_Kannabe_Kogen_Kannabe_Highland_Toyooka_Hyogo_pref_Japan01s3.jpg"
+    },
+    {
+      "title": "「今年の漢字」は、14日に発表",
+      "body": "1年を漢字1字で表す「今年の漢字」が、もうすぐ決まります。\n14日の月曜日、京都の清水寺で発表されます。\n1995年から続く、年の瀬の恒例行事です。",
+      "sources": [
+        "https://www.kanken.or.jp/kotoshinokanji/"
+      ],
+      "image": "editions/images/2026-12-12-am-5.jpg",
+      "image_alt": "京都・清水寺の舞台と本堂",
+      "image_credit": "写真: Martin Falbisoner / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg"
+    }
+  ],
+  "talk": "むかし、スキーや雪遊びをしたことはありますか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
