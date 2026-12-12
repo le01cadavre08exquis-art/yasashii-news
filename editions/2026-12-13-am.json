@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-13-am",
+  "date": "2026-12-13",
+  "weekday": "日曜日",
+  "edition": "朝刊",
+  "weather": "きょうの佐用町は、くもりのち雨です。\n夕方から、雨になりそうです。\n高い気温は14度、低い気温は4度です。",
+  "weather_icon": "cloudy-to-rain",
+  "articles": [
+    {
+      "title": "きょう、佐用でリレーマラソン",
+      "body": "きょう朝9時前、佐用でリレーマラソンが始まります。\n佐用川の周りを、たすきをつないで走ります。\n町の内外から、約800人が参加します。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=13004"
+      ],
+      "image": "editions/images/2026-12-13-am-1.jpg",
+      "image_alt": "たすきをかけて、坂道を走るランナー（イメージ写真）",
+      "image_credit": "写真: Cassiopeia sweet / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tozan_Kowakidani_cross_Ekiden_Meidai.jpg"
+    },
+    {
+      "title": "20日に、久崎で年の市",
+      "body": "12月20日の日曜日、久崎の商店街で年の市があります。\n野菜や食べ物のお店が、34軒ならびます。\nもち投げや、抽選会もあります。",
+      "sources": [
+        "http://www.town.sayo.lg.jp/cms-sypher/www/event/detail.jsp?id=12995",
+        "https://sayo-community.org/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%91%8a%e7%9f%a5%e3%80%80%e3%82%b6%ef%bc%81%e4%b9%85%e5%b4%8e%e5%b8%822026%ef%bc%9a2026%e5%b9%b412%e6%9c%8820%e6%97%a5%ef%bd%9c%e4%bd%90%e7%94%a8%e7%94%ba/"
+      ]
+    },
+    {
+      "title": "流れ星が、よく見えるころ",
+      "body": "冬の夜空に、流れ星がよく見えるころです。\n14日の夜から15日の明け方が、いちばんです。\n今年は月明かりがなく、3年ぶりの好条件です。",
+      "sources": [
+        "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+      ],
+      "image": "editions/images/2026-12-13-am-3.jpg",
+      "image_alt": "夜空を流れる、ふたご座流星群の流れ星（イメージ写真）",
+      "image_credit": "写真: Amir shahcheraghian / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Geminid_meteor_shower.jpg"
+    },
+    {
+      "title": "三木の馬「ディーン」が、人気1位",
+      "body": "三木市の乗馬公園で、人気の馬を選ぶ投票がありました。\n1位は、5歳の馬「ディーン」です。\n来年のカレンダーの表紙を、かざります。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/miki/202612/0021131173.shtml",
+        "https://www.miki-hlp.or.jp/info/20261114/"
+      ],
+      "image": "editions/images/2026-12-13-am-4.jpg",
+      "image_alt": "人の手からニンジンを食べる馬（イメージ写真）",
+      "image_credit": "写真: Sheba_Also 43,000 photos / Wikimedia Commons (CC BY-SA 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Man_feeding_carrot_to_horse_(20830553860).jpg"
+    },
+    {
+      "title": "赤穂出身の投手が、西武へ",
+      "body": "赤穂市出身の柿本投手が、プロ野球の西武に入ります。\n中学のころは、たつの市のチームで投げました。\nふるさとの激励会で、活躍をちかいました。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/seiban/202612/0021131508.shtml"
+      ],
+      "image": "editions/images/2026-12-13-am-5.jpg",
+      "image_alt": "西武ライオンズの本拠地の球場（イメージ写真）",
+      "image_credit": "写真: Haruakibay / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Seibu-dome.jpg"
+    }
+  ],
+  "talk": "むかし、夜空で流れ星を見たことはありますか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
