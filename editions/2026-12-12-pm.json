@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-12-pm",
+  "date": "2026-12-12",
+  "weekday": "土曜日",
+  "edition": "夕刊",
+  "weather": "きょうの佐用町は、よく晴れました。\n昼は15度まで上がり、夜は冷えこみます。\nあすの日曜日は、くもりで、夕方から雨になりそうです。",
+  "weather_icon": "sunny",
+  "articles": [
+    {
+      "title": "あす、佐用でリレーマラソン",
+      "body": "あす13日の日曜日、佐用でリレーマラソンがあります。\n名前は「さようホルモン焼きうどんリレーマラソン」です。\n町の内外から、およそ800人が走ります。\n佐用川のまわりを回るので、道ばたから応援できます。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=13004"
+      ]
+    },
+    {
+      "title": "千種に、ツチノコを探す「本部」",
+      "body": "宍粟市の千種町に、ツチノコを探す「本部」ができました。\n昔、ツチノコを見たという話が多かった町です。\n道の駅ちくさにあり、竹かごなどの品も売っています。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/seiban/202612/0021120353.shtml"
+      ]
+    },
+    {
+      "title": "赤穂城で、江戸時代の水路",
+      "body": "赤穂城の跡で、江戸時代の水路の跡が見つかりました。\n海の水を引きこみ、堀の水の高さを整えていたようです。\n大きな石を積んで、しっかり造られていました。",
+      "sources": [
+        "https://www.ako-minpo.jp/news/19486.html",
+        "https://news.web.nhk/newsweb/na/nd-20261207de87807"
+      ],
+      "image": "editions/images/2026-12-12-pm-3.jpg",
+      "image_alt": "赤穂城の石垣と堀（イメージ写真）",
+      "image_credit": "写真: 663highland / Wikimedia Commons (CC BY 2.5)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:141115_Ako_Castle_Ako_Hyogo_pref_Japan01bs3.jpg"
+    },
+    {
+      "title": "カピバラが、ゆず湯に",
+      "body": "岐阜県の水族館で、カピバラがゆずのお風呂に入ります。\nもうすぐ来る、冬至にちなんだ催しです。\nきょうとあす、来週の土日も見られます。",
+      "sources": [
+        "https://aquatotto.com/info_list/info_list-40801/"
+      ],
+      "image": "editions/images/2026-12-12-pm-4.jpg",
+      "image_alt": "動物園のカピバラ（イメージ写真）",
+      "image_credit": "写真: Tatsuo Yamashita (yto) / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Capybara_Izu_Shaboten_001.jpg"
+    }
+  ],
+  "talk": "むかし、冬至の日に、ゆず湯に入りましたか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
