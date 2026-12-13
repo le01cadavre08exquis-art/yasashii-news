@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-14-am",
+  "date": "2026-12-14",
+  "weekday": "月曜日",
+  "edition": "朝刊",
+  "weather": "きょうの佐用町は、朝のうち雨で、昼からはくもりです。\n最高気温は15度、最低気温は9度の予想です。\n朝はかさを持ってお出かけください。",
+  "weather_icon": "rainy",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ],
+  "articles": [
+    {
+      "title": "きょう、赤穂で義士祭",
+      "body": "きょう12月14日は、赤穂浪士の討ち入りの日です。\n赤穂市では、123回目の「赤穂義士祭」が開かれます。\n俳優の松平健さんが、大石内蔵助の役で行列に出ます。",
+      "sources": [
+        "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html"
+      ],
+      "image": "editions/images/2026-12-14-am-1.jpg",
+      "image_alt": "赤穂義士祭で、みこしをかつぐ人たち（イメージ写真）",
+      "image_credit": "写真: Corpse Reviver / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ako_Gishisai_De09_03.jpg"
+    },
+    {
+      "title": "佐用のホップで、ビール",
+      "body": "佐用町の江川などで、ビールの原料のホップが育てられています。\nそのホップを使ったビールが、今年も売り出されました。\n苦みのある味と、果物のような香りの2種類です。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/seiban/202612/0021110467.shtml"
+      ],
+      "image": "editions/images/2026-12-14-am-2.jpg",
+      "image_alt": "緑色のホップの実（イメージ写真）",
+      "image_credit": "写真: H. Zell / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Humulus_lupulus_012.jpg"
+    },
+    {
+      "title": "あす、姫新線の一部が運休",
+      "body": "あす15日、姫新線の佐用駅と津山駅の間で、線路の工事があります。\nそのため、昼間の一部の列車が運休になります。\nお出かけの前に、時刻を確かめると安心です。",
+      "sources": [
+        "https://x.com/jrwest_Oka_Fuku/status/2132189122240614839"
+      ],
+      "image": "editions/images/2026-12-14-am-3.jpg",
+      "image_alt": "姫新線を走る列車（イメージ写真）",
+      "image_credit": "写真: Suikotei / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:JR_West_Kiha_122_at_Himeji_Station.jpg"
+    },
+    {
+      "title": "丹波竜が、ふるさとに帰る",
+      "body": "丹波市で見つかった恐竜「丹波竜」の骨の模型が、福井から戻ります。\n15日と18日に、組み立てる様子を見学できます。\n場所は、丹波市の「たんば恐竜博物館」です。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/tanba/202611/0021073067.shtml",
+        "https://burari-tambaji.com/event/1026"
+      ],
+      "image": "editions/images/2026-12-14-am-4.jpg",
+      "image_alt": "たんば恐竜博物館に飾られた丹波竜の全身の骨の模型",
+      "image_credit": "写真: Palaeotaku / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tambatitanis_TDM1JH.jpg"
+    },
+    {
+      "title": "子どもたちが「赤とんぼ」の歌碑を工作",
+      "body": "たつの市の園児が、「赤とんぼ」の歌碑を工作で作りました。\n段ボールや折り紙を使った、手作りの品です。\n作詞した三木露風ゆかりの「霞城館」に飾られています。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/seiban/"
+      ],
+      "image": "editions/images/2026-12-14-am-5.jpg",
+      "image_alt": "赤とんぼ（アキアカネ）（イメージ写真）",
+      "image_credit": "写真: Alpsdake / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sympetrum_frequens_(male).JPG"
+    }
+  ],
+  "talk": "むかし、忠臣蔵の映画やお芝居を見たことはありますか？"
+}
