@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-13-pm",
+  "date": "2026-12-13",
+  "weekday": "日曜日",
+  "edition": "夕刊",
+  "weather": "今夜の佐用町は、雨になりそうです。\nあす14日の月曜日は、雨のちくもりです。\nあすの高い気温は14度、低い気温は9度です。",
+  "weather_icon": "rainy",
+  "articles": [
+    {
+      "title": "20日に、図書館でクリスマスのお話会",
+      "body": "12月20日の日曜日、佐用の図書館でお話会があります。\nクリスマスのお話を聞き、フェルトの飾りを作ります。\n5歳から小学生までが対象で、参加は無料です。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=13005"
+      ]
+    },
+    {
+      "title": "姫路の祭り屋台が、34年越しに地域へ",
+      "body": "姫路の美術工芸館にあった祭り屋台が、地域に譲られます。\n1993年にも譲る話がありましたが、かないませんでした。\n来年の秋祭りで、34年越しに町へ出ます。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/himeji/202612/0021130966.shtml"
+      ],
+      "image": "editions/images/2026-12-13-pm-2.jpg",
+      "image_alt": "姫路市大塩の、秋祭りの屋台（イメージ写真）",
+      "image_credit": "写真: 弥 / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ooshio_nishinochou_yatai.JPG"
+    },
+    {
+      "title": "中学生の駅伝で、兵庫が男女とも入賞",
+      "body": "きょう、滋賀県で全国中学校駅伝がありました。\n兵庫の代表は、男子が6位、女子が8位でした。\n男女そろっての入賞は、4年ぶりです。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/sports/202612/0021132632.shtml"
+      ],
+      "image": "editions/images/2026-12-13-pm-3.jpg",
+      "image_alt": "たすきをつないで走る、駅伝の選手（イメージ写真）",
+      "image_credit": "写真: machu. / Wikimedia Commons (CC BY-SA 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2009_INTERNATIONAL_CHIBA_EKIDEN_(%E5%9B%BD%E9%9A%9B%E5%8D%83%E8%91%89%E9%A7%85%E4%BC%9D_2009)_3rd_Leg_(4126844125).jpg"
+    },
+    {
+      "title": "鎌倉の八幡さまで、すす払い",
+      "body": "鎌倉の鶴岡八幡宮で、年末のすす払いがありました。\n1年のけがれを、払い落とします。\n12月13日は、正月の準備を始める「事始め」の日です。",
+      "sources": [
+        "https://news.web.nhk/newsweb/na/nd-20261213de90772"
+      ],
+      "image": "editions/images/2026-12-13-pm-4.jpg",
+      "image_alt": "鎌倉の鶴岡八幡宮（イメージ写真）",
+      "image_credit": "写真: Ocdp / Wikimedia Commons (CC0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tsurugaoka_Hachimangu_001.jpg"
+    },
+    {
+      "title": "養父で、初めてのウイスキー",
+      "body": "養父市の蒸留所が、初めてのウイスキーを売り出しました。\n3年かけて、じっくり寝かせたものです。\n華やかな香りと、甘い後味が自慢です。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/tajima/202612/0021131295.shtml"
+      ],
+      "image": "editions/images/2026-12-13-pm-5.jpg",
+      "image_alt": "ウイスキーをつくる、銅の蒸留釜（イメージ写真）",
+      "image_credit": "写真: Keeezawa / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Hakushu_distillery_Pot_still.jpg"
+    }
+  ],
+  "talk": "むかし、年末の大掃除やすす払いを、家族でしましたか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
