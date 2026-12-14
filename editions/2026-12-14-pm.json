@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-14-pm",
+  "date": "2026-12-14",
+  "weekday": "月曜日",
+  "edition": "夕刊",
+  "weather": "きょうの佐用町は、くもりです。夜は、小雨がぱらつくかもしれません。\n最高気温は17度、最低気温は9度の予想です。\nあすは晴れ時々くもりで、少し寒くなります。",
+  "weather_icon": "cloudy",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ],
+  "articles": [
+    {
+      "title": "佐用に、新しいお酒の蔵",
+      "body": "佐用町に、お酒をつくる小さな蔵ができました。\n佐用の酒米と「佐用もち大豆」を使ったお酒です。\n名前は「燈（ともり）」で、12月26日に売り出す予定です。",
+      "sources": [
+        "https://camp-fire.jp/projects/994763/view",
+        "https://x.com/sake_hayate/status/2132312579863429258"
+      ],
+      "image": "editions/images/2026-12-14-pm-1.jpg",
+      "image_alt": "酒蔵の軒先につるされた杉玉（イメージ写真）",
+      "image_credit": "写真: Makoragi / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sakabayashi_(Sugidama)_at_Chiyonosono_Sake_Brewery_(Yamaga,_Kumamoto).jpg"
+    },
+    {
+      "title": "今年の漢字は「嵐」",
+      "body": "今年1年を表す漢字が、「嵐」に決まりました。\nきょう、京都の清水寺で、大きな筆で書かれました。\nスケートの金メダルで起きた「感動の嵐」も、理由の一つです。",
+      "sources": [
+        "https://www.yomiuri.co.jp/national/20261214-GYT1T00279/"
+      ],
+      "image": "editions/images/2026-12-14-pm-2.jpg",
+      "image_alt": "紅葉に囲まれた京都の清水寺（イメージ写真）",
+      "image_credit": "写真: Martin Falbisoner / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg"
+    },
+    {
+      "title": "警察犬をめざして、犬たちが挑戦",
+      "body": "三木市で、警察を手伝う犬を選ぶ審査がありました。\nシェパードなど39頭が、においを頼りに足あとを追いました。\n合格した犬は、来年4月から1年間活躍します。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/society/202612/0021126936.shtml",
+        "https://www.sun-tv.co.jp/suntvnews/news/2026/12/11/98381/"
+      ],
+      "image": "editions/images/2026-12-14-pm-3.jpg",
+      "image_alt": "警察官と、シェパードの警察犬（イメージ写真）",
+      "image_credit": "写真: PvOberstein / Wikimedia Commons (CC0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Police_Dog_at_Toronto_Open_House_03.jpg"
+    },
+    {
+      "title": "丹波で、羊のしめ飾り",
+      "body": "来年のえとは「ひつじ」です。\n丹波市の大森さんの家に、羊をかたどった大きなしめ飾りが飾られました。\nご家族で、毎年手作りしているそうです。",
+      "sources": [
+        "https://www.asahi.com/articles/ASVD74328VD7PIHB002M.html"
+      ]
+    }
+  ],
+  "talk": "むかし、お正月のしめ飾りを、家で作ったことはありますか？"
+}
