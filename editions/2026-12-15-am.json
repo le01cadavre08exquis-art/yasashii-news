@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-15-am",
+  "date": "2026-12-15",
+  "weekday": "火曜日",
+  "edition": "朝刊",
+  "weather": "きょうの佐用町の天気は、晴れ時々くもりです。昼間は11度ほどで、雨の心配は少なそうです。朝は6度ほどと冷えますので、あたたかくしてお過ごしください。",
+  "weather_icon": "partly-cloudy",
+  "articles": [
+    {
+      "title": "佐用川で、リレーマラソン",
+      "body": "13日の日曜日、佐用でリレーマラソンがありました。\n家族や仲間で、たすきをつないで走ります。\n走ったあとは、名物のホルモン焼きうどんです。",
+      "sources": [
+        "https://sayo-m.com/",
+        "https://x.com/spicy_yagi/status/2132021344237699315"
+      ],
+      "image": "editions/images/2026-12-11-pm-1.jpg",
+      "image_alt": "たすきをつないで走る駅伝の様子（イメージ写真）",
+      "image_credit": "写真: Cassiopeia sweet / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tozan_Kowakidani_cross_Ekiden_Meidai.jpg"
+    },
+    {
+      "title": "年賀状は、20日から",
+      "body": "今年の年賀状は、12月20日から受け付けます。\n明治のころからの「15日」が、初めて変わりました。\n元日に届けるには、27日までに出すと安心です。",
+      "sources": [
+        "https://www.post.japanpost.jp/question/140.html",
+        "https://www.asahi.com/articles/ASVDG2PD6VDGUTIL00BM.html"
+      ],
+      "image": "editions/images/2026-12-15-am-2.jpg",
+      "image_alt": "昭和24年（1949年）のお年玉つき年賀はがき",
+      "image_credit": "写真: Japan Post / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Japanese_New_year_post_card_in_1949.JPG"
+    },
+    {
+      "title": "赤穂の義士祭に、4万人",
+      "body": "きのう14日、赤穂で義士祭がありました。\n松平健さんが、大石内蔵助の役で歩きました。\nおよそ4万人が、行列を見に集まりました。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/society/202612/0021136293.shtml"
+      ],
+      "image": "editions/images/2026-12-11-pm-5.jpg",
+      "image_alt": "赤穂義士祭の行列（以前の祭りの写真）",
+      "image_credit": "写真: Corpse Reviver / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ako_Gishisai_De09_12.jpg"
+    },
+    {
+      "title": "相生のカキの地図が、2年ぶりに",
+      "body": "相生市で、カキ料理の店の地図ができました。\n去年はカキの育ちが悪く、お休みでした。\n今年はよくとれて、21の店がのっています。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/seiban/202612/0021136433.shtml"
+      ],
+      "image": "editions/images/2026-12-11-pm-3.jpg",
+      "image_alt": "殻つきのカキ（イメージ写真）",
+      "image_credit": "写真: David Monniaux / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_p1040848.jpg"
+    },
+    {
+      "title": "カピバラが、ゆず湯に",
+      "body": "19日から、姫路セントラルパークでカピバラの温泉が始まります。\n来年1月11日までは、ゆず湯になります。\nビーバーが一緒に入ることもあるそうです。",
+      "sources": [
+        "https://www.central-park.co.jp/event/2751/"
+      ],
+      "image": "editions/images/2026-12-15-am-5.jpg",
+      "image_alt": "お湯につかるカピバラ（伊豆の動物園、イメージ写真）",
+      "image_credit": "写真: inunami / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Izu_Shaboten_Zoo_Capybara_Bath.jpg"
+    }
+  ],
+  "talk": "むかし、年賀状は何枚くらい書きましたか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
