@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-16-am",
+  "date": "2026-12-16",
+  "weekday": "水曜日",
+  "edition": "朝刊",
+  "weather": "きょうの佐用町の天気は、くもりのち雨です。\n昼間は晴れ間もあり、13度ほどになります。\n夜9時ごろから雨になりそうです。\n朝は1度ほどと冷えますので、あたたかくしてお過ごしください。",
+  "weather_icon": "cloudy-to-rain",
+  "articles": [
+    {
+      "title": "佐用の大豆が、梅田のお店に",
+      "body": "佐用町でとれる「佐用もち大豆」。\nこの大豆で作ったみそや豆腐が、大阪・梅田のお店に並びました。\n12日に大丸梅田店の地下にできた、スーパーの品です。",
+      "sources": [
+        "https://umeda.keizai.biz/photoflash/14805/"
+      ],
+      "image": "editions/images/2026-12-16-am-1.jpg",
+      "image_alt": "大豆の粒の写真（イメージ）",
+      "image_credit": "写真（イメージ）: アメリカ農務省 / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Soybean.USDA.jpg"
+    },
+    {
+      "title": "囲碁の天元戦、井山さんが勝利",
+      "body": "囲碁の大きな勝負「天元戦」の最後の一局が、15日に徳島市でありました。\n井山裕太さんが勝ち、7年ぶりに天元に返り咲きました。\n5回の勝負のうち、3回勝っての決着です。",
+      "sources": [
+        "https://www.nikkansports.com/general/news/202612150001573.html",
+        "https://news.web.nhk/newsweb/na/nd-20261215de91959"
+      ],
+      "image": "editions/images/2026-12-16-am-2.jpg",
+      "image_alt": "碁盤と白と黒の碁石の写真（イメージ）",
+      "image_credit": "写真（イメージ）: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Go_--_2021_--_6732.jpg"
+    },
+    {
+      "title": "神戸のバスケット、今夜は地元で",
+      "body": "プロバスケットボールの「神戸ストークス」。\n今夜7時すぎから、神戸の会場で島根のチームと戦います。\n前の試合は京都に惜しくも負けたので、巻き返しをめざします。",
+      "sources": [
+        "https://game.storks.jp/gamelp/game_20261216",
+        "https://www.sun-tv.co.jp/suntvnews/"
+      ]
+    },
+    {
+      "title": "来週の22日は、冬至",
+      "body": "12月22日の火曜日は、冬至です。\n一年で、昼がいちばん短い日です。\nゆず湯に入って、体を温める習わしがあります。",
+      "sources": [
+        "https://www.city.adachi.tokyo.jp/esekanri/fukushi-kenko/kenko/yuzuyu20261222.html"
+      ]
+    }
+  ],
+  "talk": "むかし、冬至の日に、ゆず湯に入ったり、かぼちゃを食べたりしましたか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
