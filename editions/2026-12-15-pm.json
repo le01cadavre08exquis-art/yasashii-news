@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-15-pm",
+  "date": "2026-12-15",
+  "weekday": "火曜日",
+  "edition": "夕刊",
+  "weather": "きょうの佐用町は、くもりのち晴れです。\n最高気温は12度、最低気温は7度の予想です。\nあすは晴れのち雨で、朝は3度ほどと冷えこみます。",
+  "weather_icon": "partly-cloudy",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ],
+  "articles": [
+    {
+      "title": "土曜日、天文台で「ろうそくの夜」",
+      "body": "12月19日の土曜日、西はりま天文台で「キャンドルナイト」があります。\n夕方6時から、ろうそくの灯りが天文台をつつみます。\n夜7時半からは、望遠鏡で冬の星を見る会もあります。",
+      "sources": [
+        "https://www.nhao.jp/public/news/261219CN.html"
+      ],
+      "image": "editions/images/2026-12-11-pm-2.jpg",
+      "image_alt": "冬の西はりま天文台の建物",
+      "image_credit": "写真: ぷんすけ / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:NHAO_buildings_in_winter.jpg"
+    },
+    {
+      "title": "日曜日、南光で野球教室",
+      "body": "12月20日の日曜日、南光スポーツ公園で野球教室があります。\n教えるのは、楽天イーグルスの小深田大翔選手です。\n会場では、地元のおいしいものの市も開かれます。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=13008"
+      ]
+    },
+    {
+      "title": "姫路の浜に、砂のお城",
+      "body": "姫路市の白浜の海岸に、砂でつくった姫路城ができました。\n高さは1.8メートル、砂を8トン使っています。\n石垣や屋根まで細かくつくられ、1月17日まで見られます。",
+      "sources": [
+        "https://www.sun-tv.co.jp/suntvnews/news/2026/12/15/98434/"
+      ],
+      "image": "editions/images/2026-12-11-pm-4.jpg",
+      "image_alt": "本物の姫路城（砂のお城のお手本）",
+      "image_credit": "写真: Gorgo / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_0804_1.jpg"
+    },
+    {
+      "title": "三田のネギが、いちばんの時期",
+      "body": "三田市で、ネギのとり入れが盛んです。\n寒さで、甘みが強くなっています。\n煮ると甘くとろっとして、鍋にぴったりだそうです。",
+      "sources": [
+        "https://www.sun-tv.co.jp/suntvnews/news/2026/12/15/98436/",
+        "https://www.jarokko.or.jp/other/press/2026/12/post-222.html"
+      ],
+      "image": "editions/images/2026-12-15-pm-3.jpg",
+      "image_alt": "束ねた長ネギ（イメージ写真）",
+      "image_credit": "写真: Fumikas Sagisavas / Wikimedia Commons (CC0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Beijing_scallions.jpg"
+    },
+    {
+      "title": "朝来の美術館に、ひつじが180点",
+      "body": "来年のえとは「ひつじ」です。\n朝来市の美術館に、ひつじの焼き物や絵が並んでいます。\nおよそ180点で、1月11日まで見られます。",
+      "sources": [
+        "https://www.sun-tv.co.jp/suntvnews/news/2026/12/14/98414/"
+      ],
+      "image": "editions/images/2026-12-15-pm-4.jpg",
+      "image_alt": "六甲山牧場のひつじ（イメージ写真）",
+      "image_credit": "写真: Ogiyoshisan / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sheep_Corriedale_from_Rokkosan_Pasture1_DSCN6656_20090504.JPG"
+    }
+  ],
+  "talk": "むかし、冬の鍋には何を入れるのが好きでしたか？"
+}
