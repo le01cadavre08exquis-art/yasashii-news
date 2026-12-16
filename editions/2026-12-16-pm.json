@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-16-pm",
+  "date": "2026-12-16",
+  "weekday": "水曜日",
+  "edition": "夕刊",
+  "weather": "佐用町は、夕方からくもりです。\n夜9時ごろから、雨になりそうです。\nあすの朝も雨ですが、昼すぎから晴れてきます。\nあすの最高気温は15度ほどで、少しあたたかくなります。",
+  "weather_icon": "cloudy-to-rain",
+  "articles": [
+    {
+      "title": "たつの市の「観光大使」を募集",
+      "body": "たつの市が、来年の「観光大使」を募集しています。\n佐用町に住む18歳以上の方も、応募できます。\n選ばれた2人は、お祭りなどで町の良さを伝えます。\nしめきりは、1月18日です。",
+      "sources": [
+        "https://www.city.tatsuno.lg.jp/soshiki/1023/gyomu/1/11444.html"
+      ],
+      "image": "editions/images/2026-12-16-pm-1.jpg",
+      "image_alt": "たつの市の龍野城（イメージ写真）",
+      "image_credit": "写真: ブレイズマン / Wikimedia Commons (CC0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tatsuno_Castle23.jpg"
+    },
+    {
+      "title": "三田で、66年ぶりの大相撲",
+      "body": "大相撲の冬の巡業が、三田市でありました。\n三田で開かれるのは、66年ぶりです。\n横綱どうしの取組もあり、大きな歓声がわきました。",
+      "sources": [
+        "http://www.kobe-np.co.jp/news/sanda/202612/0021139823.shtml",
+        "http://www.kobe-np.co.jp/news/sanda/202609/0020787376.shtml"
+      ],
+      "image": "editions/images/2026-12-16-pm-2.jpg",
+      "image_alt": "横綱の土俵入り（イメージ写真）",
+      "image_credit": "写真: 日陰猫Joga / Wikimedia Commons (CC BY 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Yokozuna-dohyou-iri_(Hakuhou).jpg"
+    },
+    {
+      "title": "日本の探査機が、火星を写す",
+      "body": "日本の探査機「MMX」が、火星の写真を撮りました。\n10月に打ち上げられ、いま火星へ向かっています。\n遠くに、赤みがかった火星が写っています。\n写真は、きょう16日に公開されました。",
+      "sources": [
+        "https://www.jaxa.jp/press/2026/12/20261216-1_j.html",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92232"
+      ],
+      "image": "editions/images/2026-12-16-pm-3.jpg",
+      "image_alt": "赤い惑星、火星（アメリカの探査機の写真、イメージ写真）",
+      "image_credit": "写真: NASA（Lošmi 編集） / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris_EDIT.jpg"
+    },
+    {
+      "title": "紅白歌合戦の、審査員が決まる",
+      "body": "大みそかの「紅白歌合戦」。\n審査員の8人が、きょう決まりました。\nスケートの三浦璃来さんと木原龍一さんや、女優の加賀まりこさんらです。",
+      "sources": [
+        "https://news.web.nhk/newsweb/na/nd-20261216de92229",
+        "https://x.com/nhk_kouhaku/status/2133019531924877721"
+      ]
+    },
+    {
+      "title": "明石の駅ビルに、まちの本棚",
+      "body": "明石駅の前のビルに、本棚ができました。\n手続きなしで、本をただで借りられます。\n図書館で使わなくなった本を、生かしています。",
+      "sources": [
+        "http://www.kobe-np.co.jp/news/akashi/202612/0021139769.shtml"
+      ]
+    }
+  ],
+  "talk": "むかし、大相撲を見に行ったり、ラジオやテレビで応援したりしましたか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
