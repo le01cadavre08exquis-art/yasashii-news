@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-17-am",
+  "date": "2026-12-17",
+  "weekday": "木曜日",
+  "edition": "朝刊",
+  "weather": "佐用町は、朝のうちは雨です。\n昼からは、くもりになります。\n最高気温は16度ほどで、あたたかめです。\nあすは晴れますが、朝は2度まで冷えます。",
+  "weather_icon": "rainy",
+  "articles": [
+    {
+      "title": "あさって、上月で「クリスマスの灯り展」",
+      "body": "19日の土曜日、上月で「クリスマスの灯り展」があります。\n小学生と中学生が、地元の皆田和紙(かいだわし)で行燈(あんどん)を作りました。\nその行燈が、会場に飾られます。\n夕方5時半からは、上月駅の明かりもともります。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=13014"
+      ],
+      "image": "editions/images/2026-12-17-am-1.jpg",
+      "image_alt": "JR上月駅の駅舎（イメージ写真）",
+      "image_credit": "写真: Mitsuki-2368 / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:JRW_kozuki_sta.jpg"
+    },
+    {
+      "title": "日曜日、久崎の商店街で「久崎市」",
+      "body": "20日の日曜日、久崎の商店街で「久崎市」が開かれます。\n朝10時半から、地元の野菜や食べ物が並びます。\n恒例のもち投げや、くじ引きもあります。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=13015"
+      ]
+    },
+    {
+      "title": "ハチ北高原で、とち餅づくり",
+      "body": "香美町のハチ北高原で、とち餅が作られました。\nトチの実は、アク抜きに長い手間がかかります。\n地元の人たち14人で、25キロ分を丸めました。\nお正月に、泊まり客のお雑煮に入ります。",
+      "sources": [
+        "https://www.sun-tv.co.jp/suntvnews/news/2026/12/16/98465/",
+        "https://www.asahi.com/articles/ASVDJ35CLVDJPIHB005M.html"
+      ],
+      "image": "editions/images/2026-12-17-am-3.jpg",
+      "image_alt": "とち餅（イメージ写真）",
+      "image_credit": "写真: エコ殿様 / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tochimaochi.jpg"
+    },
+    {
+      "title": "姫路出身の研究者が、ふるさと大使に",
+      "body": "姫路市出身の服部有宏さん(66)が、「姫路ふるさと大使」になりました。\n服部さんは、アメリカの有名な医学の賞を受けた方です。\n「研究の楽しさを、若い人に伝えたい」と話しました。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/society/202612/0021143169.shtml",
+        "https://www.city.himeji.lg.jp/shisei/0000034828.html"
+      ]
+    },
+    {
+      "title": "善光寺の「御開帳」は、来年の春",
+      "body": "長野の善光寺で、来年の春に「御開帳」があります。\n7年に1度だけ、仏さまを特別に拝める行事です。\n期間は、4月4日から6月19日までです。",
+      "sources": [
+        "https://www.zenkoji.jp/2026/05/01/24028/",
+        "https://www.jcci.or.jp/news/news/2026/0929105112.html"
+      ],
+      "image": "editions/images/2026-12-17-am-5.jpg",
+      "image_alt": "長野の善光寺（イメージ写真）",
+      "image_credit": "写真: Sl-Ziga / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Zenkoji-Nagano.JPG"
+    }
+  ],
+  "talk": "むかし、もち投げで、おもちを拾ったことはありますか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
