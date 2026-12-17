@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-18-am",
+  "date": "2026-12-18",
+  "weekday": "金曜日",
+  "edition": "朝刊",
+  "weather": "佐用町は、晴れ時々くもりです。\n最高気温は14度ほどです。\n朝は2度ほどまで冷えます。\n朝は霧が出やすいので、お出かけの際はお気をつけください。",
+  "weather_icon": "partly-cloudy",
+  "articles": [
+    {
+      "title": "久崎駅に、クリスマスツリー",
+      "body": "佐用町の久崎駅に、クリスマスツリーが飾られました。\n佐用日本語学校の学生さんと、上月保育園の子どもたちが飾りつけました。\nたくさんの飾りと明かりで、駅がはなやいでいます。",
+      "sources": [
+        "https://x.com/chizukyu/status/2133471090005700859"
+      ],
+      "image": "editions/images/2026-12-18-am-1.jpg",
+      "image_alt": "久崎駅（イメージ写真）",
+      "image_credit": "写真: Corpse Reviver / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kuzaki_Station_01.jpg"
+    },
+    {
+      "title": "淡路島のレタスが、出荷の最盛期",
+      "body": "南あわじ市で、冬のレタスの出荷が最盛期です。\n兵庫県は、冬のレタスの全国有数の産地です。\n農家の方が、収穫に追われています。",
+      "sources": [
+        "https://news.web.nhk/newsweb/na/nd-20261217de92975"
+      ],
+      "image": "editions/images/2026-12-18-am-2.jpg",
+      "image_alt": "レタス畑（イメージ写真）",
+      "image_credit": "写真: MaedaAkihiko / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Leaf-Lettuce-field.jpg"
+    },
+    {
+      "title": "三田の幼稚園に、本場のサンタ",
+      "body": "三田市は、12月を「サンタ月間」にしています。\n「さんだ」と「サンタ」の響きが似ているからです。\n幼稚園に、フィンランドからサンタが来ました。\n子どもたちは、お礼に歌を歌いました。",
+      "sources": [
+        "https://news.jp/i/1506217666081243302",
+        "https://news.web.nhk/newsweb/na/nd-20261216de92552"
+      ]
+    },
+    {
+      "title": "あすから、子どものしめ縄づくり",
+      "body": "西宮の「キッザニア甲子園」で、しめ縄づくりが始まります。\n始まりは、あすの19日からです。\n来年の干支、ひつじの飾りに色を塗ります。",
+      "sources": [
+        "https://news.jp/i/1506217666081243302"
+      ]
+    },
+    {
+      "title": "ペンギンの赤ちゃんが、お披露目",
+      "body": "和歌山県白浜町の「アドベンチャーワールド」の話です。\nイワトビペンギンの仲間の赤ちゃんが、公開されました。\n大きな声で「ピッ」と鳴き、よく食べるそうです。\n名前は、26日に発表されます。",
+      "sources": [
+        "https://www.aws-s.com/topics/detail?id=top4820",
+        "https://prtimes.jp/main/html/rd/p/000001232.000040302.html"
+      ],
+      "image": "editions/images/2026-12-18-am-5.jpg",
+      "image_alt": "イワトビペンギンの仲間（イメージ写真）",
+      "image_credit": "写真: Arjan Haverkamp / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Eudyptes_moseleyi_-Zoologischer_Garten_Berlin,_Germany-8a.jpg"
+    }
+  ],
+  "talk": "むかし、クリスマスやお正月の飾りつけをしたことはありますか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/",
+    "https://x.com/SayoTown/status/2133657670724816910"
+  ]
+}
