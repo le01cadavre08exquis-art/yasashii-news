@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-17-pm",
+  "date": "2026-12-17",
+  "weekday": "木曜日",
+  "edition": "夕刊",
+  "weather": "佐用町は、くもりのち晴れです。\n最高気温は14度ほどです。\n今夜は晴れて、冷えてきます。\nあすも晴れますが、朝は2度まで下がります。",
+  "weather_icon": "partly-cloudy",
+  "articles": [
+    {
+      "title": "佐用の消防署が「年末の見回り」",
+      "body": "佐用消防署が、年末の見回りをしています。\n野焼きの火が、大きな火事になることもあります。\n「町から火事をなくしましょう」と呼びかけています。",
+      "sources": [
+        "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=13016"
+      ],
+      "image": "editions/images/2026-12-17-pm-1.jpg",
+      "image_alt": "消防車（イメージ写真）",
+      "image_credit": "写真: Corpse Reviver / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Canter_Fire_engine_02.jpg"
+    },
+    {
+      "title": "千種で、ツチノコさがしが復活",
+      "body": "お隣の宍粟市千種町で、ツチノコさがしが始まりました。\n道の駅ちくさに「発見・研究本部」ができました。\n道の駅を営むのは、佐用町安川の福祉の法人です。\n昭和40年代には、見たという話が相次いだそうです。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/seiban/202612/0021120353.shtml"
+      ]
+    },
+    {
+      "title": "高砂出身の2人が、ドラフト1位",
+      "body": "高砂市出身の2人が、プロ野球のドラフト1位に選ばれました。\n阪神の榊原七斗さんと、広島の山里宝さんです。\n2人は、同じ松陽中学校の出身です。\nきょうの夕方、そろって市役所を訪ねます。",
+      "sources": [
+        "https://harimania.com/news/takasago-draft-1st-hyokeihomon-2026/",
+        "https://x.com/nhk_KOBE_/status/2133442078713758133"
+      ]
+    },
+    {
+      "title": "土曜日、姫路でサンタの行進",
+      "body": "19日の土曜日、姫路で「サンタパレード」があります。\nサンタの服を着た人たちが、駅から姫路城まで歩きます。\n夕方4時半からで、200人が参加できます。",
+      "sources": [
+        "https://www.kisspress.jp/event/66877/"
+      ],
+      "image": "editions/images/2026-12-17-pm-4.jpg",
+      "image_alt": "姫路城（イメージ写真）",
+      "image_credit": "写真: Reggaeman / Wikimedia Commons (パブリックドメイン)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_The_Keep_Towers.jpg"
+    },
+    {
+      "title": "来年はひつじ年、動物園で「ヒツジ展」",
+      "body": "来年の干支は、ひつじです。\n栃木の宇都宮動物園で、26日から「ヒツジ展」が開かれます。\n毛のある姿と、毛を刈った姿の模型が並びます。",
+      "sources": [
+        "https://kyodonewsprwire.jp/release/202612172533"
+      ]
+    }
+  ],
+  "talk": "むかし、年末に「火の用心」の夜回りをしたことはありますか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
