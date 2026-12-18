@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-19-am",
+  "date": "2026-12-19",
+  "weekday": "土曜日",
+  "edition": "朝刊",
+  "weather": "佐用町は、朝のうち雨のところもありますが、日中はくもりです。\n最高気温は13度ほどで、日中は寒さが和らぎます。\n朝は5度ほどまで冷えます。",
+  "weather_icon": "cloudy",
+  "articles": [
+    {
+      "title": "佐用町の上月城を、昔の姿で再現",
+      "body": "佐用町の山城「上月城」が、昔の姿で再現されました。\n無料の案内道具に加わり、色々な向きから見られます。\n上月城は今も、山歩きの場所として親しまれています。",
+      "sources": [
+        "https://web.pref.hyogo.lg.jp/whk02/press/20261218.html"
+      ],
+      "image": "editions/images/2026-12-19-am-1.jpg",
+      "image_alt": "兵庫県佐用町の上月城跡の風景（イメージ写真）",
+      "image_credit": "写真: Reggaeman / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kozuki_Castle.JPG"
+    },
+    {
+      "title": "播磨灘のカキ、ことしは育ちが順調",
+      "body": "播磨灘のカキが、ことしは順調に育っています。\n生産する人たちが、兵庫県庁へ報告に訪れました。\n濃い味と、火を通してもぷりぷりの食感が自慢です。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/society/202612/0021149492.shtml"
+      ],
+      "image": "editions/images/2026-12-19-am-2.jpg",
+      "image_alt": "殻付きのカキ（イメージ写真）",
+      "image_credit": "写真: David Monniaux / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_p1040848.jpg"
+    },
+    {
+      "title": "丹波竜の全身の骨、組み立てを見学",
+      "body": "福井県に貸し出されていた「丹波竜」の骨が戻りました。\n丹波市の博物館で、骨を組み立てる見学会がありました。\n大きな骨を運ぶ姿を、見に来た人が見守りました。",
+      "sources": [
+        "https://www.sun-tv.co.jp/suntvnews/news/2026/12/18/98499/"
+      ],
+      "image": "editions/images/2026-12-19-am-3.jpg",
+      "image_alt": "博物館に展示された大型恐竜の全身骨格（イメージ写真）",
+      "image_credit": "写真: Brian Deegan / Wikimedia Commons (CC BY-SA 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cetiosaurus_Dinosaur_Skeleton,_Leicester_Museum_-_geograph.org.uk_-_7771936.jpg"
+    },
+    {
+      "title": "あす全国高校駅伝、兵庫から3校が出場",
+      "body": "あす日曜日に、京都で全国高校駅伝が開かれます。\n兵庫からは、男女あわせて3つの学校が出場します。\n女子は朝10時すぎ、男子はお昼すぎに始まります。",
+      "sources": [
+        "https://www.kobe-np.co.jp/news/sports/202612/0021149171.shtml"
+      ],
+      "image": "editions/images/2026-12-19-am-4.jpg",
+      "image_alt": "駅伝で走る選手たち（イメージ写真）",
+      "image_credit": "写真: Syced / Wikimedia Commons (CC0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Waseda_Ekiden_at_Yokohama_Nissan_Stadium_2.jpg"
+    },
+    {
+      "title": "神戸で、本物のトナカイに会える催し",
+      "body": "神戸どうぶつ王国で、本物のトナカイに会えます。\n西日本でトナカイに会えるのは、ここだけだそうです。\n立派な角を間近に見る催しは、25日まで開かれます。",
+      "sources": [
+        "https://trilltrill.jp/articles/5270121"
+      ],
+      "image": "editions/images/2026-12-19-am-5.jpg",
+      "image_alt": "冬の景色の中のトナカイ（イメージ写真）",
+      "image_credit": "写真: Alice / Wikimedia Commons (CC BY-SA 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Reindeer_in_Winter_-_geograph.org.uk_-_3371243.jpg"
+    }
+  ],
+  "talk": "冬の味覚のカキは、焼きガキやカキ鍋など、どの食べ方がお好きですか。",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/",
+    "https://weather.yahoo.co.jp/weather/28/6310/28501.html"
+  ]
+}
