@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-18-pm",
+  "date": "2026-12-18",
+  "weekday": "金曜日",
+  "edition": "夕刊",
+  "weather": "佐用町の今夜は、晴れ時々くもりです。\n夜にかけて、5度ほどまで冷えます。\nあすの土曜日は、くもり時々晴れです。\n最高気温は13度ほど、朝は4度ほどです。",
+  "weather_icon": "partly-cloudy",
+  "articles": [
+    {
+      "title": "ラジオ番組で、佐用町を特集",
+      "body": "兵庫のラジオ番組で、佐用町が紹介されます。\n放送は、来年1月15日の午後2時20分ごろです。\nおすすめのお店や場所の便りを募っています。",
+      "sources": [
+        "https://x.com/KissVivalaradio/status/2133804462825197703",
+        "https://www.hyogo-chosonkai.jp/kiss-fm"
+      ],
+      "image": "editions/images/2026-12-18-pm-1.jpg",
+      "image_alt": "佐用駅の風景（イメージ写真）",
+      "image_credit": "写真: 由紀奈 / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%90%E7%94%A8%E9%A7%85.jpg"
+    },
+    {
+      "title": "姫路城の夜の灯り、2月末まで延長",
+      "body": "姫路城と大手前通りが、夜に光で飾られています。\n好評のため、2月28日まで延長が決まりました。\n夕方5時から夜10時まで、明かりがともります。",
+      "sources": [
+        "https://www.city.himeji.lg.jp/sangyo/0000028413.html",
+        "https://x.com/HimejiCityBot/status/2133809016660754537"
+      ],
+      "image": "editions/images/2026-12-18-pm-2.jpg",
+      "image_alt": "夜の姫路城のライトアップ（イメージ写真）",
+      "image_credit": "写真: Corpse Reviver / Wikimedia Commons (Public domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Blue_Himeji_Castle_at_night_03.jpg"
+    },
+    {
+      "title": "神戸の若いサッカー選手、日本一へ",
+      "body": "ヴィッセル神戸の若いチームが、西日本で優勝しました。\nあさって20日に、日本一をかけた決勝があります。\n相手は、東日本で勝った千葉の高校です。",
+      "sources": [
+        "https://x.com/visselacademy/status/2132015213495132662",
+        "https://www.sportingnews.com/jp/soccer/news/20261220-u18-premier-league-final-card-time-tv-ott/c055a05c10f20fa03b2eb862"
+      ]
+    },
+    {
+      "title": "園児が、お正月の「花もち」づくり",
+      "body": "岐阜県の保育園で、子どもたちが餅をつきました。\n紅白のお餅を、木の枝に丸く巻きつけます。\n飛騨に伝わる、お正月の飾り「花もち」です。",
+      "sources": [
+        "https://newsdig.tbs.co.jp/articles/-/3166302"
+      ]
+    },
+    {
+      "title": "冬至を前に、サルに「ゆず湯」",
+      "body": "福岡市の動物園で、20日に「ゆず湯」があります。\nニホンザルのために、40度ほどのお湯をはります。\n毎年ひらかれる、冬のあたたかい行事です。",
+      "sources": [
+        "https://www.47news.jp/15395613.html"
+      ],
+      "image": "editions/images/2026-12-18-pm-5.jpg",
+      "image_alt": "お湯につかるニホンザル（イメージ写真）",
+      "image_credit": "写真: Kelly Drewett / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Snow_Monkeys_at_Jigokudani_Monkey_Park,_Japan.jpg"
+    }
+  ],
+  "talk": "むかし、冬至にゆず湯へ入ったり、かぼちゃを食べたりしましたか？",
+  "weather_sources": [
+    "https://tenki.jp/forecast/6/31/6310/28501/"
+  ]
+}
